@@ -1,0 +1,21 @@
+{
+  "name": "vitis-vinifera-l-theme",
+  "displayName": "Vitis Vinifera L Theme",
+  "description": "Custom Color Theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Vitis Vinifera L Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Vitis Vinifera L Theme-color-theme.json"
+      }
+    ]
+  }
+}
